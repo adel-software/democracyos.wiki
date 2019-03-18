@@ -1,7 +1,7 @@
 blocking point 🥇 
-1-the solution not build in windows environnement , it look like a hard issue .. orginal contributor did'nt solve it .
-2-the solution not build with last NodeJs/npm version
-3-the npm update ask for some update 👍 ..
+* the solution not build in windows environnement , it look like a hard issue .. orginal contributor did'nt solve it .
+* the solution not build with last NodeJs/npm version
+* the npm update ask for some update 👍 ..
 
 npm update
 npm WARN deprecated babel-preset-es2015@6.24.1: 🙌  Thanks for using Babel: we recommend using babel-preset-env now: please read babeljs.io/env to update!
