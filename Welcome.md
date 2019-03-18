@@ -174,3 +174,62 @@ npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@
 added 1515 packages from 975 contributors and audited 14601 packages in 166.959s
 found 80 vulnerabilities (49 low, 11 moderate, 20 high)
   run `npm audit fix` to fix them, or `npm audit` for details 
+
+npm audit fix
+npm ERR! code ELOCKVERIFY
+npm ERR! Errors were found in your package-lock.json, run  npm install  to fix them.
+npm ERR!     Missing: arr-diff@~3.0.0
+npm ERR!     Missing: eslint@~3.18.0
+npm ERR!     Missing: eslint-config-democracyos@~1.1.0
+npm ERR!     Missing: google-translate@~2.0.4
+npm ERR!     Missing: gulp-jasmine@^2.2.1
+npm ERR!     Missing: gulp-pleeease@^2.0.2
+npm ERR!     Missing: json-file-plus@^3.0.0
+npm ERR!     Missing: nodemon@^1.14.11
+npm ERR!     Missing: nomnom@^1.8.1
+npm ERR!     Missing: supertest@~3.0.0
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\adel_\AppData\Roaming\npm-cache\_logs\2019-03-18T18_27_17_411Z-debug.log
+
+npm install
+npm WARN deprecated nomnom@1.8.1: Package no longer supported. Contact support@npmjs.com for more info.
+npm WARN deprecated css-mqpacker@4.0.1: Package no longer supported. Contact support@npmjs.com for more info.
+npm WARN deprecated csswring@4.2.3: Package no longer supported. Contact support@npmjs.com for more info.
+npm WARN deprecated browserslist@1.3.6: Browserslist 2 could fail on reading Browserslist >3.0 config used in other tools.
+npm WARN deprecated boom@2.10.1: This version is no longer maintained. Please upgrade to the latest version.
+npm WARN deprecated hoek@2.16.3: This version is no longer maintained. Please upgrade to the latest version.
+npm WARN deprecated cryptiles@2.0.5: This version is no longer maintained. Please upgrade to the latest version.
+npm WARN deprecated circular-json@0.3.3: CircularJSON is in maintenance only, flatted is its successor.
+npm WARN jadeify@4.6.0 requires a peer of browserify@>= 2.4.0 < 14 but none is installed. You must install peer dependencies yourself.
+npm WARN react-paginate@5.3.1 requires a peer of react@^16.0.0 but none is installed. You must install peer dependencies yourself.
+
+added 16 packages from 8 contributors and audited 18522 packages in 18.458s
+found 90 vulnerabilities (50 low, 20 moderate, 20 high)
+  run `npm audit fix` to fix them, or `npm audit` for details
+
+npm audit fix
+npm WARN jadeify@4.6.0 requires a peer of browserify@>= 2.4.0 < 14 but none is installed. You must install peer dependencies yourself.
+npm WARN react-paginate@5.3.1 requires a peer of react@^16.0.0 but none is installed. You must install peer dependencies yourself.
+
++ express@4.16.4
++ google-translate@2.2.0
++ compression@1.7.4
++ watchify@3.11.1
++ gulp-stylint@4.0.2
++ moment@2.24.0
++ body-parser@1.18.3
+added 53 packages from 80 contributors, removed 25 packages, updated 24 packages and moved 5 packages in 28.12s
+fixed 26 of 90 vulnerabilities in 18522 scanned packages
+  48 vulnerabilities required manual review and could not be updated
+  4 package updates for 16 vulns involved breaking changes
+  (use `npm audit fix --force` to install breaking changes; or refer to `npm audit` for steps to fix these manually)
+
+npm audit
+npm ERR! code ELOCKVERIFY
+npm ERR! Errors were found in your package-lock.json, run  npm install  to fix them.
+npm ERR!     Missing: mongoose@~4.10.8
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\adel_\AppData\Roaming\npm-cache\_logs\2019-03-18T18_37_05_567Z-debug.log
+
