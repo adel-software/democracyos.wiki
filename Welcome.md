@@ -1,5 +1,6 @@
 blocking point 🥇 
 * the solution not build in windows environnement , it look like a hard issue .. orginal contributor did'nt solve it .
+* possible solution https://gist.github.com/branneman/8048520
 * the solution not build with last NodeJs/npm version
 * the npm update ask for some update 👍 ..
 
