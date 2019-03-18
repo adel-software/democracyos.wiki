@@ -41,5 +41,5 @@ by
     "prepublish": "npm run snyk-protect"
   },
 * run in the cmd : `npm install`
-* run in the cmd : `npm run build`
+* run in the cmd : `npm run build` ( i get issue with missing folder assets in all sub-folder from democracyos\public\lib
 * run in the cmd : `npm run start`  the server must work connect to http://localhost:3000
